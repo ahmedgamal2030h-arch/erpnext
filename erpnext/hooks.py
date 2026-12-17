@@ -13,8 +13,8 @@ app_home = "/desk/home"
 add_to_apps_screen = [
 	{
 		"name": app_name,
-		"logo": "/assets/erpnext/images/erpnext-logo.svg",
-		"title": app_title,
+		"logo": "/assets/erpnext/images/sinamix-logo.png",
+		"title": "Sinamix",
 		"route": app_home,
 		"setup_wizard_text": "Let's give your business a home.",
 		"has_permission": "erpnext.check_app_permission",
@@ -147,7 +147,7 @@ website_generators = ["BOM", "Sales Partner"]
 
 website_context = {
 	"favicon": "/assets/erpnext/images/erpnext-favicon.svg",
-	"splash_image": "/assets/erpnext/images/erpnext-logo.svg",
+	"splash_image": "/assets/erpnext/images/sinamix-logo.png",
 }
 
 # nosemgrep
